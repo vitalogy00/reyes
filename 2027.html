@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Reyes 2026 · Lista de regalos</title>
+<style>
+:root{--ink:#24332f;--muted:#75817b;--paper:#f5f3ed;--card:#fffefa;--green:#264d40;--line:#e7e5dc;--gold:#d8b978}*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.5 system-ui,-apple-system,Segoe UI,sans-serif}.hero{padding:64px 7vw 45px;background:var(--green);color:white}.eyebrow{text-transform:uppercase;letter-spacing:.18em;font-size:.75rem;color:#d7c48e}.hero h1{font:500 clamp(2.4rem,6vw,4.7rem)/1.05 Georgia,serif;margin:10px 0}.hero p{color:#d8e0db;max-width:620px}.nav{display:flex;gap:10px;flex-wrap:wrap;margin-top:25px}.nav a{color:white;text-decoration:none;border:1px solid #ffffff55;padding:7px 14px;border-radius:20px;font-size:.9rem}.wrap{max-width:1250px;margin:auto;padding:35px 22px 80px}.person{padding-top:26px;margin-bottom:62px;scroll-margin:20px}.person-head{display:flex;align-items:end;justify-content:space-between;border-bottom:1px solid var(--line);padding-bottom:13px;margin-bottom:22px}.person h2{font:500 2rem Georgia,serif;margin:0}.count{color:var(--muted);font-size:.9rem}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(245px,1fr));gap:18px}.card{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 6px 20px #24332f08}.photo{height:190px;background:linear-gradient(145deg,#e7e7dc,#f5e8d5);display:grid;place-items:center;position:relative;overflow:hidden}.photo:before,.photo:after{content:'';position:absolute;border-radius:50%;background:#ffffff55}.photo:before{width:180px;height:180px;left:-60px;top:-88px}.photo:after{width:130px;height:130px;right:-40px;bottom:-75px}.photo > span:not(.tag){font-size:4rem;z-index:1;filter:drop-shadow(0 8px 8px #0002)}.photo > img{display:block;width:auto!important;height:auto!important;max-width:100%!important;max-height:190px!important;object-fit:contain!important;padding:8px!important}.tag{position:absolute;z-index:2;left:13px;top:13px;border-radius:99px;background:white;padding:5px 11px;font-size:.75rem;font-weight:650}.body{padding:17px 18px 18px;display:flex;flex-direction:column;flex:1}.body h3{font-size:1.04rem;line-height:1.3;margin:0 0 11px}.price{font:600 1.15rem Georgia,serif;margin-bottom:12px}.price small{font:400 .78rem system-ui;color:var(--muted)}.note{border-top:1px solid var(--line);padding-top:11px;color:#5d6963;font-size:.87rem;min-height:48px}.note b{color:var(--ink)}.btn{margin-top:16px;background:var(--green);color:white;text-align:center;padding:11px;border-radius:9px;text-decoration:none;font-weight:600}.btn:hover{background:#386451}.foot{color:var(--muted);font-size:.8rem;margin-top:20px} @media(max-width:600px){.hero{padding:45px 22px 35px}.person-head{align-items:start;gap:12px;flex-direction:column}}
+</style></head>
+<body><header class="hero"><div class="eyebrow">Navidad · 2026</div><h1>Lista de regalos</h1><p>Ideas, enlaces y detalles para cada persona, reunidos en un solo sitio.</p><nav class="nav"><a href="#Alicia">Alicia</a><a href="#Julio">Julio</a><a href="#Silvia">Silvia</a><a href="#Manuel">Manuel</a><a href="#Lucia">Lucía</a></nav></header><main class="wrap" id="app"></main>
+<script>
+const people=[
+{name:'Alicia',gifts:[
+['Guantes BEAST RAGE de levantamiento de pesas','Deporte','🏋️','https://www.amazon.es/dp/B0BSNTRPPQ?ref=cm_sw_r_cso_wa_mwn_dp_3VPS2VRW9HH6YGP7TCGS&ref_=cm_sw_r_cso_wa_mwn_dp_3VPS2VRW9HH6YGP7TCGS&social_share=cm_sw_r_cso_wa_mwn_dp_3VPS2VRW9HH6YGP7TCGS&rsd=JIdvX7nf61zKqs%2F%2B%2B%2BlE6gLCG6LiXwOmdwDDVdq3jnfE2TkWuMACMztaCsNpoy0CZ7CSNWUijVunrVlRNav5gHRs0T21tSr%2F%2B6ivH7Mm3wHy8RKLZrwmiYbPX%2BCb&edk=AQIDAHgOZZCMJvsAWWx2XENlCtOhnyGPYOfcOPZapfcvWNpQvQEaPm3RsZ%2FqFIrMHB%2B0WCyxAAAAfjB8BgkqhkiG9w0BBwagbzBtAgEAMGgGCSqGSIb3DQEHATAeBglghkgBZQMEAS4wEQQMlFMzv2ny3h6zadyCAgEQgDsAWlzCMOujPVbJXP%2FDSFdzmtcp7Cn%2BgMKn2r0QsEm3dCVAMnBKxqZMWK4gbcDZfuRyebo2KI8R6gO%2FLQ%3D%3D','8,06 €','Talla M · Color rosa','https://m.media-amazon.com/images/I/71vWgAsxqnL._AC_SX679_.jpg'],['Zapatillas Under Armour Charged Assert 11','Deporte','👟','https://www.underarmour.es/es-es/p/ua-charged%2B-assert-11/6006724.html?dwvar_6006724_color=698','65,00 €','Talla 38 · Comprar solo estas o las otras zapatillas','https://underarmour.scene7.com/is/image/Underarmour/6006724-698_DEFAULT?rp=standard-20pad%7CcartFullDesktop&qlt=85&bgc=f0f0f0&wid=400&hei=500&size=380%2C480&op_usm=1.75%2C0.3%2C2%2C0'],
+['Zapatillas de correr Under Armour Ascend Violeta','Deporte','👟','https://www.decathlon.es/es/p/mp/zapatillas-de-correr-under-armour-ascend-violeta/2df6edf7-7cf4-41ae-80b0-35f551a7a88a/c16','65,00 €','Talla 38 · Comprar solo estas o las otras zapatillas','https://contents.mediadecathlon.com/m40267216/k$986262e2135404b25291b7b9c4983411/picture.jpg?format=auto&f=969x0'],
+['Mochila Viaje Cabina Avion 45x36x20 para Easyjet','Viaje','🧳','https://www.amazon.es/YOKGO-40x30X20-Expandible-40x30x25-Impermeable/dp/B0GTP5QGBY?th=1','28,87 €','Color negro','https://m.media-amazon.com/images/I/71sChzrfjYL._AC_SX679_.jpg'],
+['Plastoy One Piece Hucha Op-Op Fruit - Plástico - 16 cm','Coleccionismo','🏴‍☠️','https://www.amazon.es/COLLECTOYS-Piece-Hucha-OP-OP-Fruit/dp/B0DQYRC8YX','14,99 €','Fruta Ope-Ope · One Piece','https://m.media-amazon.com/images/I/71q--SGWwSL._AC_SX679_.jpg'],
+['El disco que salvó a Bunbury (Cara B)','Libros','📚','https://www.amazon.es/dp/8483812118?bestFormat=true','15,67 €','Formato pequeño · Cara B','https://m.media-amazon.com/images/I/81R7XzsNg2L._SY466_.jpg'],
+['Dirty Dancing (LP-Vinilo)','Música','🎵','https://www.elcorteingles.es/musica/A18115791-dirty-dancing-lp-vinilo/','21,99 €','','https://dam.elcorteingles.es/producto/www-001005106131310-00.jpg?impolicy=frontWeb&width=1200&shape=square'],
+['Zadig L’Intense Eau de Parfum','Belleza','🌸','https://www.primor.eu/es_es/zadig-voltaire-zadig-l-intense-eau-de-parfum-142597.html','45,94 €','','https://cdn2.primor.eu/media/catalog/product/cache/6b78ac9ed927a3c2db42a3c84dab4ce5/3/4/3423222137977_1_fa2a.jpg'],
+['DECATHLON Sujetador deportivo sujeción media sin costuras Mujer negro','Deporte','🏃‍♀️','https://www.decathlon.es/es/p/sujetador-deportivo-sujecion-media-sin-costuras-mujer-decathlon-negro/343671/c1m8772915','5,99 €','Talla M','https://contents.mediadecathlon.com/p2871903/k$ed5be85c891cb98626b47b92a98804c6/picture.jpg?format=auto&f=3000x0'] ]},
+{name:'Julio',gifts:[
+['Loewe Esencia Eau de Parfum','Belleza','🧴','https://www.primor.eu/es_es/loewe-esencia-eau-de-parfum-112449.html','73,49 €','Frasco de 50 ML','https://cdn2.primor.eu/media/catalog/product/cache/6b78ac9ed927a3c2db42a3c84dab4ce5/8/4/8426017079730_M_5742.jpg'],
+['Mochila Traveller','Viaje','🎒','https://pacomartinez.com/products/mochila-traveller-40400252','39,99 €','','https://pacomartinez.com/cdn/shop/files/PM_LOGOMANIA96772_negro.jpg?v=1777426558&width=1800'],
+['Nivea Men Gel Facial Hyaluron','Belleza','🧴','https://www.primor.eu/es_es/nivea-gel-facial-hyaluron-anti-age-16264.html','11,94 €','','https://cdn2.primor.eu/media/catalog/product/cache/6b78ac9ed927a3c2db42a3c84dab4ce5/4/0/4005900825971_03fa.jpg'],
+['Difusor spray Lemon Bergamot','Hogar','🕯️','https://www.zarahome.com/es/200-ml-difusor-spray-lemon-bergamot-l41429706','18,00 €','Zara Home · 200 ml','https://static.zarahome.net//assets/public/e3b8/e4d1/6201431d928e/51b7b5d82db4/41429706122-a7/41429706122-a7.jpg?ts=1769770912148&f=auto'],
+['Ambientador mikado Lemon Bergamot','Hogar','🌿','https://www.zarahome.com/es/100-ml-ambientador-mikado-lemon-bergamot-l41427703','18,00 €','Zara Home · 100 ml','https://static.zarahome.net//assets/public/a5e9/a41e/b9ff4637a27d/fcbcb6d7a169/41427703122-a7/41427703122-a7.jpg?ts=1770635702306&f=auto'] ]},
+{name:'Silvia',gifts:[
+['Hervidor eléctrico Kettle Retro · Create','Cocina','🫖','https://www.create-store.com/es/comprar-hervidores-de-agua/133536-kettle-retro-hervidor-de-agua-electrico.html?id_c=758054','29,95 €','','https://cdn.create-store.com/es/wk/5431008/kettle-retro-hervidor-de-agua-electrico.jpg?cf-resize=gallery'],
+['Molinillo Coffee Grinder Studio · Create','Cocina','☕','https://www.create-store.com/es/comprar-molinillos-de-cafe/210456-coffee-grinder-studio-molinillo-de-cafe-y-alimentos-de-acero-inoxidable.html?id_c=580292','16,95 €','','https://cdn.create-store.com/es/wk/4426624/coffee-grinder-studio-molinillo-de-cafe-y-alimentos-de-acero-inoxidable.jpg?cf-resize=gallery'],
+['Anorak engomado con capucha Windproof','Ropa','🧥','https://www.zara.com/es/es/anorak-engomado-capucha-windproof-p03046235.html?v1=620348429&v2=2419045','59,95 €','Color camel oscuro · Talla S · Pedir ticket regalo','https://static.zara.net/assets/public/d2c8/cefe/1bf44e299daf/60e2315ef005/03046235751-p/03046235751-p.jpg?ts=1796388064448&w=560'],
+['Prada Paradoxe Intense Eau de Parfum','Belleza','🌸','https://www.primor.eu/es_es/prada-paradoxe-intense-edp-112126.html','51,86 €','30 ml','https://cdn2.primor.eu/media/catalog/product/cache/6b78ac9ed927a3c2db42a3c84dab4ce5/3/6/3614273961707_1_97ed.jpg'],
+['3ina The No Rules Stick','Belleza','💄','https://www.primor.eu/es_es/3ina-the-no-rules-stick-barra-de-maquillaje-multiusos-108485.html','16,94 €','Tono 244 Rojo','https://cdn2.primor.eu/media/catalog/product/cache/6b78ac9ed927a3c2db42a3c84dab4ce5/M/_/M_0ML29196_1_f730.jpg'],
+['Pañuelo plisado con flecos','Moda','🧣','https://www.parfois.com/es/es/accesorios/panuelos/panuelo-plisado-con-flecos/251884_BUM.html','17,99 €','','https://www.parfois.com/on/demandware.static/-/Sites-parfois-master-catalog/default/dw69140fab/images/hi-res/262/51/251884_BU_1yf.jpg'],
+['Estuche Collistar’s best-sellers','Belleza','✨','https://www.primor.eu/es_es/collistar-estuche-minis-icons-134566.html','21,94 €','','https://cdn2.primor.eu/media/catalog/product/cache/f3020b7489dcfc4d1d147cf4dad07b7f/8/0/8015150009485_ICONS_1_76ff.webp'],
+['Olaplex Iconic Stylers Set Nº6 y Nº7','Belleza','🧴','https://www.primor.eu/es_es/olaplex-iconic-stylers-set-de-peinado-n-6-y-n-7-protector-termico-y-anti-encrespamiento-153867.html','29,95 €','Protector térmico y anti-encrespamiento','https://cdn2.primor.eu/media/catalog/product/cache/f3020b7489dcfc4d1d147cf4dad07b7f/i/c/iconic_stylers_set_aa27.webp'] ]},
+{name:'Manuel',gifts:[
+['Punk Rock Blitzkrieg: Mi vida en los Ramones','Libros','📚','https://www.amazon.es/Punk-Rock-Blitzkrieg-Ramones-l-Cupula/dp/8448021398','22,00 €','Tapa dura','https://m.media-amazon.com/images/I/A1NTqft4VkL._SY466_.jpg'],
+['Juego de Ganzúas 25 Piezas con 2 Cerraduras Transparente','Aficiones','🗝️','https://www.amazon.es/IPSXP-Transparente-Capacitaci%C3%B3n-principiantes-profesionales/dp/B07GXN5YMK','20,99 €','','https://m.media-amazon.com/images/I/817x6DYPaiL._AC_SX679_.jpg'],
+['Converse Chuck Taylor All Star Alta Lona · Negro','Calzado','👟','https://www.elcorteingles.es/deportes/A14564588-negro-pr-zapatillas-casual-unisex-chuck-taylor-all-star-alta-lona-converse/','74,99 €','Talla 41 · Color negro · Pedir ticket regalo · Ref. 001082368201453','https://dam.elcorteingles.es/producto/www-0888757904891-00.jpg?impolicy=Resize&width=1200&height=1200'],
+['Yves Saint Laurent L’homme Eau de Toilette','Belleza','🧴','https://www.druni.es/l-homme-yves-saint-laurent-eau-toilette-hombre','68,50 €','100 ml','https://www.druni.es/media/catalog/product/1/1/1118.jpg?quality=80&fit=bounds&height=750&width=750&canvas=750:750'],
+['Vans SK8-Hi · Negro / Blanco','Calzado','👟','https://www.elcorteingles.es/moda-mujer/A52569984-negro-blanco-pr-zapatillas-casual-unisex-sk8-hi-vans/','95,00 €','Talla 41 · Pedir ticket regalo','https://dam.elcorteingles.es/producto/www-0700053629363-01.jpg?impolicy=frontWeb&width=1200&shape=square'],
+['Paraguas hombre plegable','Accesorios','☂️','https://www.elcorteingles.es/moda-hombre/A55416096-negro-pr-paraguas-hombre-plegable-golf-automatico-abre-y-cierra-antiviento-microfibra-con-varillas-de-fibra-de-vidrio/','28,95 €','O paraguas similar, plegable y negro','https://dam.elcorteingles.es/producto/www-001002434593683-00.jpg?impolicy=frontWeb&width=1200'],
+['Eucerin Anti-pigment Serum Corporal Áreas Sensibles 75 ml','Belleza','🧴','https://www.elcorteingles.es/parafarmacia/A200383315-4006000014401-pr-anti-pigment-serum-corporal-areas-sensibles-75ml/','23,90 €','75 ml','https://dam.elcorteingles.es/producto/www-001026334401317-00.jpg?impolicy=frontWeb&width=1200'],
+['NIVEA Men Protege & Cuida 75 ml','Belleza','🧴','https://www.druni.es/men-protege-cuida-nivea-crema-hidratante-protectora-masculina','6,50 €','Comprar varios si se quiere','https://www.druni.es/media/catalog/product/1/3/1362071.jpg?quality=80&fit=bounds&height=750&width=750&canvas=750:750'] ]},
+{name:'Lucia',gifts:[
+['Narciso Rodriguez Pure Musc Eau de Parfum para mujer','Belleza','🌸','https://www.druni.es/pure-musc-narciso-rodriguez-eau-parfum-mujer','60,00 €','100 ml o 50 ml','https://www.druni.es/media/catalog/product/3/3/3356.jpg?quality=80&fit=bounds&height=750&width=750&canvas=750:750'],
+['Juego de ollas de hierro fundido prémium · SilverCrest','Cocina','🍲','https://www.lidl.es/p/silvercrest-juego-de-ollas-de-hierro-fundido-premium-o-23-cm-1-9-l-2-9-l-4-2-l/p100409641?selectedAttr=P_FARBE%7Crot','59,99 €','','https://www.lidl.es/assets/gcp00e620463c7f48078f57c6c8f6571fb1.jpg'],
+['Esterilla de masaje acupresión','Bienestar','🧘','https://www.decathlon.es/es/p/esterilla-de-masaje-acupresion/343121/c251c309m8767817','24,99 €','','https://contents.mediadecathlon.com/p2437026/k$e1e63269248f5eb2f3a2901f02e8a948/picture.jpg?format=auto&f=3000x0'],
+['MoKo Funda para Kindle de 6 pulgadas · Denim negro','Tecnología','📱','https://www.amazon.es/dp/B0H7RK81GW','17,99 €','Compatible con Kindle de 6 pulgadas · Denim negro','https://m.media-amazon.com/images/I/718icWcbJzL._AC_SX679_.jpg'],
+['A Dictionary of Color Combinations','Libros','📚','https://www.amazon.es/dp/4861522471','25,99 €','','https://m.media-amazon.com/images/I/61CCq+e0vWL._SL1500_.jpg'],
+['LIORQUE Despertador Amanecer con luz natural','Hogar','⏰','https://www.amazon.es/LIORQUE-Despertador-Amanecer-Simulaci%C3%B3n-Naturaleza/dp/B0FB9CWT4D','32,48 €','Simulación de amanecer y sonidos de naturaleza','https://m.media-amazon.com/images/I/811ZNZ1P4BL._AC_SL1500_.jpg'],
+['Cardigan tejido polar suave','Ropa','🧥','https://womensecret.com/es/es/mujer/dormir-y-homewear/batas/cardigan-tejido-polar-suave/3144634.html?dwvar_3144634_color=80','19,99 €','Talla L','https://womensecret.com/dw/image/v2/AAYL_PRD/on/demandware.static/-/Sites-gc-ws-master-catalog/default/dwc669d95b/images/hi-res/P_314463496FM.jpg?sw=800&sh=1200&sm=fit&q=90'],
+['Pijama largo polar cenefa rosa','Ropa de dormir','🩷','https://womensecret.com/es/es/mujer/dormir-y-homewear/pijamas/pijama-largo-polar-cenefa-rosa/4754200.html?dwvar_4754200_color=72','24,99 €','Talla L · Elegir uno de los dos pijamas','https://womensecret.com/dw/image/v2/AAYL_PRD/on/demandware.static/-/Sites-gc-ws-master-catalog/default/dwd112133b/images/hi-res/P_475420072FM.jpg?sw=800&sh=1200&sm=fit&q=90'],
+['Pijama largo estampado corazones','Ropa de dormir','💤','https://womensecret.com/es/es/mujer/dormir-y-homewear/pijamas/pijama-largo-estampado-corazones/3134162.html?dwvar_3134162_color=97','23,99 €','Talla L · Elegir uno de los dos pijamas','https://womensecret.com/dw/image/v2/AAYL_PRD/on/demandware.static/-/Sites-gc-ws-master-catalog/default/dw2de0780d/images/hi-res/P_313416297FM.jpg?sw=800&sh=1200&sm=fit&q=90'],
+['Real Techniques Brocha Mini Multitask','Belleza','🖌️','https://www.marvimundo.com/real-techniques-brocha-mini-multiusos-112136','6,95 €','','https://www.marvimundo.com/media/catalog/product/cache/518e3b5a49ee791f58fe9c877f5bd626/0/7/079625017045_v21.jpg'],
+['HI NINGER Kit de Sushi · 20 piezas','Cocina','🍣','https://www.amazon.es/dp/B0BD5PVB1V','26,99 €','Kit para principiantes','https://m.media-amazon.com/images/I/81zKlJnYqZL._AC_SL1500_.jpg'] ]},
+];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const renderGift=g=>{const photo=g[6]?'<img src="'+esc(g[6])+'" alt="'+esc(g[0])+'" style="display:block;max-width:100%;max-height:190px;width:auto;height:auto;object-fit:contain;padding:8px">':'<span>'+esc(g[2])+'</span>';const details=g[5]?'<div class="note"><b>Detalles</b><br>'+esc(g[5])+'</div>':'';return `<article class="card"><div class="photo">${photo}<span class="tag">${esc(g[1])}</span></div><div class="body"><h3>${esc(g[0])}</h3><div class="price">${esc(g[4])}${g[4]==='Precio no indicado'?'<small> · según la lista original</small>':''}</div>${details}<a class="btn" href="${esc(g[3])}" target="_blank" rel="noopener">Más Detalles +</a></div></article>`};
+document.getElementById('app').innerHTML=people.map(p=>`<section class="person" id="${esc(p.name)}"><div class="person-head"><h2>Regalos para ${esc(p.name)}</h2><span class="count">${p.gifts.length} ideas</span></div><div class="grid">${p.gifts.map(renderGift).join('')}</div></section>`).join('');
+</script></body></html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
